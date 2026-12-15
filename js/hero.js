@@ -17,7 +17,7 @@
   const ease = (v, a, b) => { const t = unit((v - a) / (b - a)); return t * t * (3 - 2 * t); };
 
   const vp = stage.querySelector('.msh-viewport'), cam = stage.querySelector('.msh-camera');
-  const layers = [...cam.children], intro = document.getElementById('mshIntro'), poster = document.getElementById('mshPoster');
+  const layers = [...cam.children], intro = document.getElementById('mshIntro');
   const viewBtn = document.getElementById('mshView'), viewTxt = document.getElementById('mshViewTxt'), viewIco = document.getElementById('mshViewIco');
   const header = document.querySelector('header');
 
@@ -60,10 +60,6 @@
     cam.style.transform = et > 0 ? `scale(${(1 + .24 * et).toFixed(5)})` : '';
     stage.style.setProperty('--msh-progress', p.toFixed(5));
     stage.dataset.phase = p < Y1 ? 'entry' : 'poster';
-    intro.classList.toggle('gone', p > .22);
-    const po = ease(p, .5, .62);
-    stage.style.setProperty('--msh-poster', po.toFixed(4));
-    poster.classList.toggle('off', po < .01);
     const end = p > .985;
     if (end !== atEnd) {
       atEnd = end;
