@@ -60,6 +60,10 @@
     cam.style.transform = et > 0 ? `scale(${(1 + .24 * et).toFixed(5)})` : '';
     stage.style.setProperty('--msh-progress', p.toFixed(5));
     stage.dataset.phase = p < Y1 ? 'entry' : 'poster';
+    /* texto: nasce em ~15–25% da rolagem e permanece até o fim */
+    const tx = ease(p, .15, .25);
+    stage.style.setProperty('--msh-text', tx.toFixed(4));
+    intro.classList.toggle('off', tx < .05);
     const end = p > .985;
     if (end !== atEnd) {
       atEnd = end;
