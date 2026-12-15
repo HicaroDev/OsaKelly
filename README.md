@@ -19,7 +19,7 @@ ficam nítidas uma a uma e a câmera aproxima no final. O botão "Vedi la compos
 Tudo está em `index.html`:
 | Item | Onde procurar |
 |---|---|
-| Foto oficial da Kelly Storni e biografia | `id="portrait"` e "Biografia e relatori" |
+| Biografia da Kelly e demais relatores (a foto `images/kelly.webp` já está no site; trocar pela oficial se houver) | `id="portrait"` e "Biografia e relatori" |
 | Programa detalhado (hoje só 3 horários) | `id="programma"` |
 | Preço: **70 CHF é fictício** (só demonstração); colocar o valor real e remover o aviso | `class="price"` e `class="notice"` ao lado |
 | Venda de ingressos (hoje só um aviso) | botão `id="reserve"` e a FAQ "Come posso acquistare" |

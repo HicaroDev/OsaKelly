@@ -30,3 +30,5 @@
 .msh-hint{position:absolute;left:50%;bottom:16px;translate:-50% 0;opacity:var(--msh-intro);font:10px var(--caps);letter-spacing:.2em;color:var(--cream);text-decoration:none;text-transform:uppercase;white-space:nowrap}
 @media(max-width:800px){.msh-mark{display:none}.msh-overlay:before{background:linear-gradient(0deg,rgba(40,3,12,.9),rgba(40,3,12,.6) 45%,rgba(40,3,12,0) 80%)}.msh{--len:3}.msh-plane img{object-position:var(--focus-phone,96% 50%)}.msh-intro{bottom:52px;max-width:92%}.msh-intro h1{font-size:clamp(40px,11vw,66px);margin:14px 0}.msh-intro .lead{max-width:340px;font-size:15px}.msh-intro .details{margin:14px 0 18px;font-size:12px}.msh-hint{display:none}}
 @media(prefers-reduced-motion:reduce){.msh-intro{translate:none}.msh{--msh-intro:1}}
+/* Foto da palestrante */
+.speaker-photo{padding:0;overflow:hidden;aspect-ratio:4/5;min-height:0}.speaker-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
