@@ -23,7 +23,7 @@ Tudo está em `index.html`:
 | Programa detalhado (hoje só 3 horários) | `id="programma"` |
 | Preço: **70 CHF é fictício** (só demonstração); colocar o valor real e remover o aviso | `class="price"` e `class="notice"` ao lado |
 | Venda de ingressos (hoje só um aviso) | botão `id="reserve"` e a FAQ "Come posso acquistare" |
-| Logos dos partners | `class="partners"` |
+| Partners: hoje 3 fotos ilustrativas (`images/partner-1..3.webp`), não são logos; trocar pelos logos reais | `class="partners"` |
 | Privacy e condições | rodapé |
 | Faixa "ANTEPRIMA" no topo | `class="preview"` (apagar ao publicar) |
 

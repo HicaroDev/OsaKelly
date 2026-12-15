@@ -32,3 +32,5 @@
 @media(prefers-reduced-motion:reduce){.msh-intro{translate:none}.msh{--msh-intro:1}}
 /* Foto da palestrante */
 .speaker-photo{padding:0;overflow:hidden;aspect-ratio:4/5;min-height:0}.speaker-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+/* Cards de partner com imagem */
+.partner{position:relative;overflow:hidden;padding:0;margin:0;aspect-ratio:4/3;border:1px solid #73421c44}.partner img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s}.partner:hover img{transform:scale(1.05)}.partner figcaption{position:absolute;left:0;right:0;bottom:0;padding:38px 16px 14px;background:linear-gradient(0deg,rgba(40,3,12,.85),rgba(40,3,12,0));color:var(--cream);font:500 12px var(--caps);letter-spacing:.16em;text-transform:uppercase;text-align:center}
