@@ -30,3 +30,17 @@
 .msh-hint{position:absolute;left:50%;bottom:16px;translate:-50% 0;opacity:var(--msh-intro);font:10px var(--caps);letter-spacing:.2em;color:var(--cream);text-decoration:none;text-transform:uppercase;white-space:nowrap}
 @media(max-width:800px){.msh{--len:3}.msh-plane img{object-position:var(--focus-phone,96% 50%)}.msh-intro{bottom:52px;max-width:92%}.msh-intro h1{font-size:clamp(40px,11vw,66px);margin:14px 0}.msh-intro .lead{max-width:340px;font-size:15px}.msh-intro .details{margin:14px 0 18px;font-size:12px}.msh-hint{display:none}}
 @media(prefers-reduced-motion:reduce){.msh-intro{translate:none}.msh{--msh-intro:1}}
+
+/* Bloco que entra quando a composição está montada: nome OSA + lema + card do evento */
+.msh-poster{position:absolute;left:var(--margin);top:clamp(72px,12%,120px);width:min(520px,90%);opacity:var(--msh-poster,0);translate:0 calc((1 - var(--msh-poster,0)) * 18px);color:var(--cream);text-shadow:0 1px 14px #30040f88}
+.msh-poster.off{visibility:hidden}
+.msh-poster:before{content:"";position:absolute;inset:-70px -150px -70px -100px;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 32% 42%,rgba(40,3,12,.6),rgba(40,3,12,0) 70%)}
+.msh-mark{display:block;width:clamp(190px,24vw,340px);height:auto;filter:drop-shadow(0 2px 14px #30040f99)}
+.msh-motto{font:italic 400 clamp(26px,2.6vw,42px)/1.1 var(--serif);margin:16px 0 22px}
+.msh-motto em{color:#e5c58b}
+.msh-event{border-left:2px solid var(--gold);padding:4px 0 4px 18px;font-size:14px;letter-spacing:.06em}
+.msh-event .eyebrow{color:#f3d699;margin-bottom:8px}
+.msh-event p{margin:2px 0}
+.msh-event .btn{margin-top:16px;padding:13px 22px;background:#d6ad68;color:#480717}.msh-event .btn:hover{background:#f5f0e7}
+@media(max-width:800px){.msh-poster{top:auto;bottom:26px;right:var(--margin);width:auto}.msh-poster:before{inset:-90px -30px -26px;background:linear-gradient(0deg,rgba(40,3,12,.88),rgba(40,3,12,.55) 60%,rgba(40,3,12,0))}.msh-mark{width:150px}.msh-motto{font-size:24px;margin:10px 0 14px}.msh-event{font-size:12px;padding-left:14px}.msh-event .btn{margin-top:12px;padding:11px 18px}}
+@media(prefers-reduced-motion:reduce){.msh-poster{display:none}}
